@@ -13,9 +13,9 @@
 </p>
 
 - 👨‍💻 All of my projects are available at
-[https://itsolution.agency/portfolio](https://itsolution.agency/portfolio) - 📝
+[https://itservicelab.com/](https://itservicelab.com/) - 📝
 I regularly write articles on
-[https://itsolution.agency/blog](https://itsolution.agency/blog) - 📫 How to
+[https://itservicelab.com/blog](https://itservicelab.com//blog) - 📫 How to
 reach me **sattarhusayn@gmail.com** - ⚡ Fun fact **,اَلۡحَمۡدُ لِلّٰہِ رَبِّ
 الۡعٰلَمِیۡن**
 
